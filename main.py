@@ -51,3 +51,25 @@ print(shopping_list[-1])
 
 # show butter
 print(shopping_list[-2])
+
+print (shopping_list)
+
+print (shopping_list[0])
+
+print (shopping_list[1])
+
+print (shopping_list[2])
+
+print (shopping_list[0],shopping_list[1],shopping_list[2])
+
+print (shopping_list[0:3])
+
+print (shopping_list[3:6])
+
+print (shopping_list[2:6])
+
+print (shopping_list[-1],shopping_list[-2],shopping_list[-3],shopping_list[-4],shopping_list[-5],shopping_list[-6])
+
+print (shopping_list[-1:-6:-1])
+
+print (shopping_list[-4:-7:-1])
